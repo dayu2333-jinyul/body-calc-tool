@@ -10,7 +10,7 @@ BMI Calculator. Free online tool — no registration required.
 
 - BMI Calculator
 - BMR / TDEE Calculator
-- Body Fat Percentage Calculator
+- Body Fat Percentage Calculator ([skinfold caliper method](https://bodycalctool.com/skinfold-body-fat-calculator))
 - Ideal Weight Calculator
 - 22 health & fitness guides
 
